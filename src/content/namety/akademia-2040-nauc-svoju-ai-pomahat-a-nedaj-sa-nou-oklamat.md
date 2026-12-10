@@ -3,7 +3,8 @@ title: "Akadémia 2040: nauč svoju AI pomáhať a nedaj sa ňou oklamať"
 pubDate: 2026-11-24T18:28:00.000+01:00
 author: Miroslav Sopko
 categories:
-  - Informatika
+  - Informatika - 2. stupeň ZŠ
+  - Informatika - 1. stupeň ZŠ
   - Iné tipy
 types:
   - APPKA
