@@ -5,6 +5,7 @@ author: Miroslav Sopko
 categories:
   - Fyzika
 types:
+  - HRA
   - APPKA
   - WEBKA
   - CVIKA
