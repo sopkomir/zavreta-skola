@@ -29,11 +29,11 @@ Keby bolo Slnko futbalová lopta na stredovom bode ihriska, aká veľká by bola
 
 ## Každá misia sa začína filmom
 
-Aplikáciu otvára takmer dvojminútový film od veľkého tresku po súčasnosť. Krátky film s hovoreným slovenským výkladom a titulkami má na začiatku každá misia. Dá sa pozastaviť aj preskočiť, takže poslúži aj ako úvod do hodiny na interaktívnej tabuli.
+Aplikáciu otvára dvojminútový film od veľkého tresku po súčasnosť. Krátky film s hovoreným slovenským výkladom a titulkami má na začiatku každá misia. Dá sa pozastaviť aj preskočiť, takže poslúži aj ako úvod do hodiny na interaktívnej tabuli.
 
 ## Desať misií
 
-- **Začiatok všetkého:** páka času od žeravej hmly po galaxie, prvé svetlo, prvé hviezdy.
+- **Začiatok všetkého:** páka času od žeravej hmly po galaxie, varenie prvého hélia, prvé svetlo, prvé hviezdy.
 - **Keby Slnko bolo lopta:** ihrisko, dedina, zrnko piesku, mapa Slovenska.
 - **Let do hĺbky:** od Zeme po okraj viditeľného vesmíru, svetlo ako meradlo.
 - **Hviezdy:** Orión nad Tatrami, život hviezdy, objav planéty z poklesu jasu.
