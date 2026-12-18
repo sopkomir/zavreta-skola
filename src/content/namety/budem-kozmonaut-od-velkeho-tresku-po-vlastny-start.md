@@ -59,7 +59,7 @@ Hviezdy, galaxie ani družice nie sú nakreslené od oka. Aplikácia pracuje s k
 
 - Vstupný test a záverečná skúška ukážu po témach, v čom sa žiak zlepšil.
 - Každá misia má ciele a rozšírenie so vzorcami pre starších.
-- K aplikácii patrí metodika s návrhmi hodín a pracovným listom.
+- K aplikácii patrí [metodika s návrhmi hodín a pracovným listom (PDF)](https://sopkomir.github.io/budem-kozmonaut/metodika-budem-kozmonaut.pdf).
 - Textový režim funguje s čítačkou obrazovky aj na zariadeniach bez 3D grafiky.
 - Žiak najprv tipuje, potom vidí výsledok a krátke vysvetlenie.
 - Pri chybe dostane stopu, po troch pokusoch riešenie.
