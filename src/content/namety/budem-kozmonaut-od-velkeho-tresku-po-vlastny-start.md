@@ -9,7 +9,7 @@ types:
   - APPKA
   - WEBKA
   - CVIKA
-image: /uploaded-images/budem-kozmonaut-hero.jpg
+image: /uploaded-images/budem-kozmonaut-hero-1-.jpg
 embedHtml: >-
   <div style="max-width:900px;margin:0 auto">
 
@@ -29,7 +29,7 @@ Keby bolo Slnko futbalová lopta na stredovom bode ihriska, aká veľká by bola
 
 ## Každá misia sa začína filmom
 
-Aplikáciu otvára dvojminútový film od veľkého tresku po súčasnosť. Krátky film s hovoreným slovenským výkladom a titulkami má na začiatku každá misia. Dá sa pozastaviť aj preskočiť, takže poslúži aj ako úvod do hodiny na interaktívnej tabuli.
+Aplikáciu otvára dva a pol minútový film od veľkého tresku po súčasnosť. Krátky film s hovoreným slovenským výkladom a titulkami má na začiatku každá misia. Dá sa pozastaviť aj preskočiť, takže poslúži aj ako úvod do hodiny na interaktívnej tabuli.
 
 ## Desať misií
 
@@ -50,7 +50,7 @@ Hviezdy, galaxie ani družice nie sú nakreslené od oka. Aplikácia pracuje s k
 
 ## Mýty, ktoré vyvraciame
 
-- Veľký tresk bol výbuch na jednom mieste.
+- Veľký tresk bol výbuch uprostred tmy, ako ho ukazujú v kine.
 - Na obežnej dráhe nie je gravitácia.
 - Hviezdy v súhvezdí sú pri sebe.
 - Čierna diera všetko vysáva.
