@@ -32,7 +32,7 @@ Cesta má 24 zastavení ako adventný kalendár. Deti môžu ísť po poradí al
 ## Kam sa pozrieme
 
 - **Ako Vianoce vznikali:** Betlehem, Egypt, Rím, Myra svätého Mikuláša, prvý živý betlehem v Grecciu, stromček v Štrasburgu, Tichá noc v Oberndorfe a prvá vianočná pohľadnica v Londýne.
-- **Ako sa slávia vo svete:** trinásť šibalov na Islande, slamený kozol vo Švédsku, hviezdna piňata v Mexiku, skalné kostoly v Etiópii, obrie lampáše na Filipínach či leto v Austrálii.
+- **Ako sa slávia vo svete:** trinásť šibalov na Islande, slamený cap vo Švédsku, hviezdna piňata v Mexiku, skalné kostoly v Etiópii, obrie lampáše na Filipínach či leto v Austrálii.
 - **Návrat domov:** oblátky s medom, kapustnica a drevený betlehem v Rajeckej Lesnej.
 
 ## Pre malých aj veľkých
